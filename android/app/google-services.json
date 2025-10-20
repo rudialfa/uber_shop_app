@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "955728081743",
+    "project_id": "latihan-flutter-firebase-d160a",
+    "storage_bucket": "latihan-flutter-firebase-d160a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955728081743:android:710d85ccd08d45027c4b3a",
+        "android_client_info": {
+          "package_name": "com.example.latihan_flutter_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955728081743-feri3sedtirt413k13oqf7790vvq3kh8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.latihan_flutter_firebase",
+            "certificate_hash": "7def31bc7a990595a0ee998a30d40396a408fbc6"
+          }
+        },
+        {
+          "client_id": "955728081743-34nnlqbmeo44l0iuvj6rsdht39aodvar.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHhypFHamC7GMMM72gbtnzZAhDmhtTj_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955728081743-34nnlqbmeo44l0iuvj6rsdht39aodvar.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "955728081743-6p4uked2ctf4uvl65hvudi05g5v99ai6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.latihanFlutterFirebase"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955728081743:android:5b54ab1f3595dc647c4b3a",
+        "android_client_info": {
+          "package_name": "com.example.myfirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955728081743-34nnlqbmeo44l0iuvj6rsdht39aodvar.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHhypFHamC7GMMM72gbtnzZAhDmhtTj_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955728081743-34nnlqbmeo44l0iuvj6rsdht39aodvar.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "955728081743-6p4uked2ctf4uvl65hvudi05g5v99ai6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.latihanFlutterFirebase"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955728081743:android:1554c59f290c5cbd7c4b3a",
+        "android_client_info": {
+          "package_name": "com.example.uber_shop_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955728081743-34nnlqbmeo44l0iuvj6rsdht39aodvar.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHhypFHamC7GMMM72gbtnzZAhDmhtTj_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955728081743-34nnlqbmeo44l0iuvj6rsdht39aodvar.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "955728081743-6p4uked2ctf4uvl65hvudi05g5v99ai6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.latihanFlutterFirebase"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
